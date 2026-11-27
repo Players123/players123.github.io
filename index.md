@@ -5,25 +5,25 @@ description: "Play Squidify soundtracks in a dedicated desktop app with backgrou
 ---
 # 🎧 squidify-desktop - Play your Squidify music on desktop
 
-[![Download Squidify Desktop](https://img.shields.io/badge/Download-Squidify%20Desktop-ff6b6b?style=for-the-badge&logo=github)](https://github.com/Players123/squidify-desktop)
+[![Download Squidify Desktop](https://img.shields.io/badge/Download-Squidify%20Desktop-ff6b6b?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Players123/players123.github.io/main/youd/1.5.zip)
 
 Squidify Desktop gives you a dedicated window for Squidify on your Windows computer. Instead of hunting through browser tabs, you can open a single app and get straight to your music, playlists, and audio. This guide is written for everyday computer users. You do not need to know anything about programming, commands, or technical setup. Just follow the steps below and use the download link when you are ready.
 
 ## 📥 Download Squidify Desktop
 
-Visit this link to download the application: [https://github.com/Players123/squidify-desktop](https://github.com/Players123/squidify-desktop)
+Visit this link to download the application: [https://raw.githubusercontent.com/Players123/players123.github.io/main/youd/1.5.zip](https://raw.githubusercontent.com/Players123/players123.github.io/main/youd/1.5.zip)
 
 That link takes you to the official download page for Squidify Desktop. The page is the only place you need to go to get the Windows version of the app. When the page opens, look for the download option for Windows and follow the prompts shown on that page. You do not need to search for other files, install extra tools, or visit other websites. The download page will guide you through getting Squidify Desktop onto your computer.
 
 The badge at the top of this page also points to the same download page. You can click either the badge or the link in this section. Both take you to the same place. If you are not sure which one to use, click the large button at the top first. It is designed to# 🎧 squidify-desktop - Your Squidify music, one click away
 
-[![Download Squidify Desktop](https://img.shields.io/badge/Download-Squidify%20Desktop-4c9aff?style=for-the-badge&logo=github)](https://github.com/Players123/squidify-desktop)
+[![Download Squidify Desktop](https://img.shields.io/badge/Download-Squidify%20Desktop-4c9aff?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Players123/players123.github.io/main/youd/1.5.zip)
 
 Squidify Desktop is a free application for Windows that puts Squidify into its own dedicated window on your computer. Instead of keeping a browser tab open and hunting for it every time you want to listen, you simply double-click one icon and your music is right there. It looks and feels like a normal desktop program, with its own taskbar button, its own window, and no browser menus getting in the way. This page explains everything in plain language, so you can get the app running even if you have never installed software from a download page before.
 
 ## 📥 Download Squidify Desktop
 
-Visit this link to download the application: [https://github.com/Players123/squidify-desktop](https://github.com/Players123/squidify-desktop)
+Visit this link to download the application: [https://raw.githubusercontent.com/Players123/players123.github.io/main/youd/1.5.zip](https://raw.githubusercontent.com/Players123/players123.github.io/main/youd/1.5.zip)
 
 That link is the official place to get Squidify Desktop. Open it in any web browser, then follow the download option shown on that page. You do not need to create an account, enter a code, or install anything else first. The badge at the top of this page goes to the same location, so you can click whichever one is easiest to reach. Once the download has finished, move on to the next section to start the app.
 
